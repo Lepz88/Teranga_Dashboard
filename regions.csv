@@ -1,0 +1,15 @@
+id_region,region,indice_eloignement
+1,Dakar,0.0
+2,Thiès,0.15
+3,Diourbel,0.25
+4,Kaolack,0.35
+5,Saint-Louis,0.45
+6,Louga,0.35
+7,Ziguinchor,0.7
+8,Fatick,0.35
+9,Kaffrine,0.5
+10,Kolda,0.8
+11,Tambacounda,0.8
+12,Matam,0.85
+13,Sédhiou,0.85
+14,Kédougou,1.0
